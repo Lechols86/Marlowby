@@ -44,8 +44,8 @@ body{
 .title img{
     margin-top: 20px;
     margin-bottom: 20px;
-    margin-left: 20px;
-    margin-right: 40px;
+    margin-left: 10px;
+    margin-right: 140px;
     height: 50%;
     width: 100%;
 
@@ -85,5 +85,11 @@ body{
     font-size: 40px;
 }
 #intro-sectiont p{
+    font-size: 20px;
+}
+#about-section h1{
+    font-size: 40px;
+}
+#about-sectiont p{
     font-size: 20px;
 }
