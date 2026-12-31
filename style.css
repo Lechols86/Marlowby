@@ -123,8 +123,8 @@ body{
     color: #00bf63;
     background-color: #def7eb;
     border-radius: 5px;
-    margin-left: 350px;
-    margin-right: 350px;
+    margin-left: 50%;
+    margin-right: 50%;
 }
 .card p{
     font-size: 15px;
@@ -145,4 +145,15 @@ button{
 }
 button:hover{
     background-color: #357265;
+}
+
+/*Featuure page*/
+.feat-grid{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 24px;
+}
+.card img{
+    float: left;
 }
