@@ -155,5 +155,7 @@ button:hover{
     margin-top: 24px;
 }
 .card img{
-    float: left;
+    
+    width: 400px;
+    height: 400px;
 }
